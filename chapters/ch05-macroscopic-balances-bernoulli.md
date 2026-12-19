@@ -17,7 +17,7 @@
 \beta \equiv \frac{\dot M/S}{\rho\bar V^2} = \frac{1}{S}\int_S\left(\frac{u}{\bar V}\right)^2dS
 ```
 
-- 층류 원관 $`\beta = 4/3`$, 난류 ≈ 1.02~1.05
+- 층류 원관 $`\beta = 4/3`$, 난류 ≈ 1.02–1.05
 
 ```math
 \sum F = \dot m(\beta_b\bar V_b - \beta_a\bar V_a) = p_aS_a - p_bS_b + F_w - F_g

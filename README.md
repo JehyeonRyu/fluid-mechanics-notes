@@ -1,7 +1,7 @@
 # 화공유체역학 (Fluid Mechanics for Chemical Engineers) 핵심 정리
 
-2025-2 화공유체역학 강의자료(1~11강)를 장별로 정리한 노트. 이동현상 경시대회 대비용.
-교재: McCabe, Smith & Harriott, *Unit Operations of Chemical Engineering* 7th ed. (Ch.1~6)
+2025-2 화공유체역학 강의자료(1–11강)를 장별로 정리한 노트. 이동현상 경시대회 대비용.
+교재: McCabe, Smith & Harriott, *Unit Operations of Chemical Engineering* 7th ed. (Ch.1–6)
 슬라이드 수식은 대부분 이미지라 표준 형태로 다시 썼고, 예제 답은 직접 계산해 확인함.
 
 | 장 | 주제 | 강의 | 핵심 |
@@ -20,4 +20,4 @@
 강의는 BSL 부호 $`\tau_{yx} = -\mu\,\partial u/\partial y`$ (운동량 플럭스 = 구배 반대 방향)를 씀. McCabe 본문은 $`+`$ 부호. 문제 풀 때 하나로 통일할 것.
 
 ## 실라버스엔 있지만 강의자료에 없는 범위
-유량 측정(오리피스·벤투리·피토관), 펌프 자체(종류·NPSH), 액체 교반·혼합 (McCabe Ch.8~9)
+유량 측정(오리피스·벤투리·피토관), 펌프 자체(종류·NPSH), 액체 교반·혼합 (McCabe Ch.8–9)
