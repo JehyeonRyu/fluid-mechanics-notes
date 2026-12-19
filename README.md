@@ -1,8 +1,9 @@
 # 화공유체역학 (Fluid Mechanics for Chemical Engineers) 핵심 정리
 
 2025-2 화공유체역학 강의자료(1–11강)를 장별로 정리한 노트. 이동현상 경시대회 대비용.
-교재: McCabe, Smith & Harriott, *Unit Operations of Chemical Engineering* 7th ed. (Ch.1–6)
-슬라이드 수식은 대부분 이미지라 표준 형태로 다시 썼고, 예제 답은 직접 계산해 확인함.
+
+- 교재: McCabe, Smith & Harriott, *Unit Operations of Chemical Engineering* 7th ed. (Ch.1–6)
+- 슬라이드 수식은 대부분 이미지라 표준 형태로 다시 썼고, 예제 답은 직접 계산해 확인함.
 
 | 장 | 주제 | 강의 | 핵심 |
 |---|---|---|---|
